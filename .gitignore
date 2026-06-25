@@ -1,0 +1,14 @@
+# Mengabaikan Virtual Environment Python
+.venv/
+venv/
+env/
+
+# Mengabaikan Cache Python
+__pycache__/
+*.pyc
+
+# Mengabaikan file variabel lingkungan (jika nanti ada)
+.env
+
+# (Opsional) Mengabaikan folder Mac OS jika kamu pakai Mac
+.DS_Store

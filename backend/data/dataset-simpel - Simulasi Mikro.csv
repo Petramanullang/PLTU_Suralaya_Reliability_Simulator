@@ -1,0 +1,9 @@
+Komponen,Frekuensi Kerusakan,Downtime (jam),MTTR (jam),MTBF (jam),Tindakan Perawatan
+Pulverizer Body,2,12,6,2754,Condition Directed
+Motor Pulverizer,3,35,12,1828,Condition Directed
+Lube Oil Sistem,15,66,4,364,Condition Directed
+Coal Feeder,9,62,7,606,Condition Directed
+Motor Coal Feeder,4,16,4,1376,Condition Directed
+Control Instrument Pulverizer,7,62,9,780,Condition Directed
+Control Instrument Coal Feeder,5,21,4,1100,Condition Directed
+(Catatan: Total waktu operasi yang digunakan sebagai dasar adalah 5520 jam ).,,,,,
