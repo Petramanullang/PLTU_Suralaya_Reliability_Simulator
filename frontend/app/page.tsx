@@ -37,16 +37,22 @@ export default function DashboardPage() {
 
     try {
       const [responseMikro, responseMakro] = await Promise.all([
-        fetch("http://localhost:8000/api/simulate/mikro", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ days, iterations }),
-        }),
-        fetch("http://localhost:8000/api/simulate/makro", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ days, iterations }),
-        }),
+        fetch(
+          "https://pltu-suralaya-reliability-simulator.onrender.com/api/simulate/mikro",
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ days, iterations }),
+          },
+        ),
+        fetch(
+          "https://pltu-suralaya-reliability-simulator.onrender.com/api/simulate/makro",
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ days, iterations }),
+          },
+        ),
       ]);
 
       if (!responseMikro.ok || !responseMakro.ok) {
