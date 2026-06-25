@@ -88,7 +88,7 @@ export function ControlPanel({ onSimulate, isSimulating }: ControlPanelProps) {
   }, [duration, iterations]);
 
   return (
-    <section aria-label="Simulation Control Panel">
+    <section aria-label="Panel Kontrol Simulasi">
       <div className="rounded-xl border border-border bg-card px-5 py-4">
         <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">
           Parameter Simulasi

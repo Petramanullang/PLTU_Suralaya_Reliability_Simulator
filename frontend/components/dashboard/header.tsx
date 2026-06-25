@@ -10,9 +10,10 @@ export function Header() {
           aria-hidden="true"
         />
         <span className="text-xs text-muted-foreground">
-          API Status: <span className="text-emerald-400 font-medium">Ready</span>
+          API Status:{" "}
+          <span className="text-emerald-400 font-medium">Ready</span>
         </span>
       </div>
     </header>
-  )
+  );
 }

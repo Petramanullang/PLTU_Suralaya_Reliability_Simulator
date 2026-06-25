@@ -78,19 +78,19 @@ export function KpiCards({ view, data, isLoading }: KpiCardsProps) {
       className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"
     >
       <KpiCard
-        title="Avg. Availability"
+        title="Rata-rata Ketersediaan"
         value={`${safeData.avg_availability}%`}
         sub={view === "mikro" ? "Rata-rata komponen" : "Rata-rata pembangkit"}
         isLoading={isLoading}
       />
       <KpiCard
         title="Total Downtime"
-        value={`${safeData.total_downtime} h`}
+        value={`${safeData.total_downtime} jam`}
         sub="Akumulasi waktu perbaikan"
         isLoading={isLoading}
       />
       <KpiCard
-        title="Freq. Breakdown"
+        title="Frekuensi Gangguan"
         value={`${safeData.total_frekuensi}x`}
         sub="Kejadian / tahun"
         isLoading={isLoading}

@@ -62,10 +62,10 @@ export function AvailabilityChart({ data, isLoading }: AvailabilityChartProps) {
       <div className="mb-6 flex items-center justify-between">
         <div>
           <h3 className="text-sm font-semibold text-foreground">
-            Availability Forecast (Simulated)
+            Prakiraan Ketersediaan (Simulasi)
           </h3>
           <p className="text-xs text-muted-foreground mt-1">
-            12-month Monte Carlo projection
+            Proyeksi Monte Carlo 12 bulan
           </p>
         </div>
       </div>

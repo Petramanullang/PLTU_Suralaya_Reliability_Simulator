@@ -21,7 +21,7 @@ export function Sidebar({ activeTab, onTabChange }: SidebarProps) {
       {/* Logo */}
       <div className="flex items-center gap-2.5 px-5 py-4 border-b border-border">
         <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-primary/10 ring-1 ring-primary/30">
-          <Cpu className="h-3.5 w-3.5 text-primary" />
+          <img src="/lightning.png" alt="" />
         </div>
         <p className="text-xs font-semibold text-foreground leading-tight">PLTU Suralaya</p>
       </div>

@@ -66,7 +66,7 @@ function AvailabilityChart({ data, isLoading }) {
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                             className: "text-sm font-semibold text-foreground",
-                            children: "Availability Forecast (Simulated)"
+                            children: "Prakiraan Ketersediaan (Simulasi)"
                         }, void 0, false, {
                             fileName: "[project]/components/dashboard/availability-chart.tsx",
                             lineNumber: 64,
@@ -74,7 +74,7 @@ function AvailabilityChart({ data, isLoading }) {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                             className: "text-xs text-muted-foreground mt-1",
-                            children: "12-month Monte Carlo projection"
+                            children: "Proyeksi Monte Carlo 12 bulan"
                         }, void 0, false, {
                             fileName: "[project]/components/dashboard/availability-chart.tsx",
                             lineNumber: 67,
@@ -454,7 +454,7 @@ function ControlPanel({ onSimulate, isSimulating }) {
         iterations
     ]);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-        "aria-label": "Simulation Control Panel",
+        "aria-label": "Panel Kontrol Simulasi",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "rounded-xl border border-border bg-card px-5 py-4",
             children: [
@@ -568,7 +568,7 @@ function DowntimeChart({ view, data, isLoading }) {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                         className: "text-sm font-semibold text-foreground",
-                        children: view === "mikro" ? "Downtime by Component" : "Downtime per Power Unit"
+                        children: view === "mikro" ? "Downtime per Komponen" : "Downtime per Unit Pembangkit"
                     }, void 0, false, {
                         fileName: "[project]/components/dashboard/downtime-chart.tsx",
                         lineNumber: 40,
@@ -576,7 +576,7 @@ function DowntimeChart({ view, data, isLoading }) {
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         className: "text-xs text-muted-foreground mt-1",
-                        children: "Cumulative hours — simulation period"
+                        children: "Akumulasi jam — periode simulasi"
                     }, void 0, false, {
                         fileName: "[project]/components/dashboard/downtime-chart.tsx",
                         lineNumber: 45,
@@ -747,14 +747,15 @@ function Header() {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                         className: "text-xs text-muted-foreground",
                         children: [
-                            "API Status: ",
+                            "API Status:",
+                            " ",
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 className: "text-emerald-400 font-medium",
                                 children: "Ready"
                             }, void 0, false, {
                                 fileName: "[project]/components/dashboard/header.tsx",
-                                lineNumber: 13,
-                                columnNumber: 23
+                                lineNumber: 14,
+                                columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
@@ -862,7 +863,7 @@ function KpiCards({ view, data, isLoading }) {
         className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(KpiCard, {
-                title: "Avg. Availability",
+                title: "Rata-rata Ketersediaan",
                 value: `${safeData.avg_availability}%`,
                 sub: view === "mikro" ? "Rata-rata komponen" : "Rata-rata pembangkit",
                 isLoading: isLoading
@@ -873,7 +874,7 @@ function KpiCards({ view, data, isLoading }) {
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(KpiCard, {
                 title: "Total Downtime",
-                value: `${safeData.total_downtime} h`,
+                value: `${safeData.total_downtime} jam`,
                 sub: "Akumulasi waktu perbaikan",
                 isLoading: isLoading
             }, void 0, false, {
@@ -882,7 +883,7 @@ function KpiCards({ view, data, isLoading }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(KpiCard, {
-                title: "Freq. Breakdown",
+                title: "Frekuensi Gangguan",
                 value: `${safeData.total_frekuensi}x`,
                 sub: "Kejadian / tahun",
                 isLoading: isLoading
@@ -1173,8 +1174,9 @@ function Sidebar({ activeTab, onTabChange }) {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "flex h-7 w-7 items-center justify-center rounded-lg bg-primary/10 ring-1 ring-primary/30",
-                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$cpu$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Cpu$3e$__["Cpu"], {
-                            className: "h-3.5 w-3.5 text-primary"
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                            src: "/lightning.png",
+                            alt: ""
                         }, void 0, false, {
                             fileName: "[project]/components/dashboard/sidebar.tsx",
                             lineNumber: 24,

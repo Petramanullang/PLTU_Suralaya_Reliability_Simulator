@@ -39,11 +39,11 @@ export function DowntimeChart({ view, data, isLoading }: DowntimeChartProps) {
       <div className="mb-6">
         <h3 className="text-sm font-semibold text-foreground">
           {view === "mikro"
-            ? "Downtime by Component"
-            : "Downtime per Power Unit"}
+            ? "Downtime per Komponen"
+            : "Downtime per Unit Pembangkit"}
         </h3>
         <p className="text-xs text-muted-foreground mt-1">
-          Cumulative hours — simulation period
+          Akumulasi jam — periode simulasi
         </p>
       </div>
 
